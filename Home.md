@@ -12,9 +12,11 @@ a)
 - open stack (traktujemy jako platformę do wirtualzicjia)
 - plugin sahara (ma api restowe), ograniczone wsprarcie dla Spark [jest dla Hadupa)
 - dostaniemy dostęp do GUI do open stack --> open procesing to sahara;    
+   
 b)    
 jak deployować apache sparka; różne rodzje węzłów;    
 zacząć od ręcznego stawia, potem można myśleć o automatyacji   
+   
 c)   
 open shift; Cardige [jak do durkarki] fejkowy do testów   
 
