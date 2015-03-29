@@ -1,18 +1,35 @@
 Będziemy rozwijać integrację z jarl
+
+3 tygodnie na kolejny etap. Określimy wymagania i projekt systemu. 
+
+# Rzeczy do przygotowania na 31/03 (albo na cały etap??):
+- Zalogoawć się na przesłane dane. 
+
+## Mateusz:
+- napisać "Feke'owy Cardrige"
+- zbadać sposób deploymentu OpenShift'a
+
+## Rafał: 
+– architektura Sparka, typy węzła, procesy
+- deployment sparka (już nie tylko lokalnie, ale na tych danych)
+
+## Konrad:
+- demo OpenStacka
+- wstępna propozycja architektury (czy to co jest poniżej ma sens)
+
+
+
+# Architektura systemu
+Spark -–[cardige]--> OpenShift (tworzy cluster) –-> Sahara deploy'uje z templatu
+
 OpenShift przesyła przez EDP do Sparka zadanie do policzenia stworzone przez użytkownika
-Dane zaciągnięte ze Swifta czy Data Source Sahary. Integracja z kontami użytkownika. Swift 
+Należy podjąć decyzję skąd zaciągamy dane - ze Swifta czy z Data Source Sahary. Należy zadbać o integracja z kontami użytkownika. Swift? 
+Itegracja ze storeagem, API
 
-
-Zalogoawć się na przesłane dane. Fejkowy Cardrige napisać. 
-Słota – architektura Sparka, typy węzła, procesy. Deployment sparka. 
-
-3 tygonei na kolejny etap. Określimy wymagania i projekt systemu. 
-
-Pszczoka – deployment OpenShifta. 
-Spark –(cardige)-> OpenShift (tworzy cluster) –
-Sahara deployuje z templatean
-Metadane:
-Rozmiar clastra, położenie danych wejściowych, wyjściowych, czas życia clastra (nieszczenie!), reużywanie clastrów. 
-
-Itegracja ze storeagem, API. 
-Za tydzień: demo Cardirga i OpenStacka. Wstępna propozycja architektury. 
+## Cardrige 
+Zawiera metadane takie jak:
+- rozmiar clastra, 
+- położenie danych wejściowych i wyjściowych, 
+- czas życia clastra 
+- sposób niszczenia clastra
+- sposób reużywania clastrów
