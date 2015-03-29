@@ -12,7 +12,7 @@ Będziemy rozwijać integrację z jarl
 - zbadać sposób deploymentu OpenShift'a
 
 ### Rafał: 
-– architektura Sparka, typy węzła, procesy
+- architektura Sparka, typy węzła, procesy
 - deployment sparka (już nie tylko lokalnie, ale na tych danych)
 
 ### Konrad:
