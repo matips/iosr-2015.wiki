@@ -5,15 +5,15 @@ Będziemy rozwijać integrację z jarl
 # Rzeczy do przygotowania na 31/03 (albo na cały etap??):
 - Zalogoawć się na przesłane dane. 
 
-## Mateusz:
+### Mateusz:
 - napisać "Feke'owy Cardrige"
 - zbadać sposób deploymentu OpenShift'a
 
-## Rafał: 
+### Rafał: 
 – architektura Sparka, typy węzła, procesy
 - deployment sparka (już nie tylko lokalnie, ale na tych danych)
 
-## Konrad:
+### Konrad:
 - demo OpenStacka
 - wstępna propozycja architektury (czy to co jest poniżej ma sens)
 
