@@ -1,5 +1,3 @@
-Welcome to the iosr-2015 wiki!
-
 Temat 3)    
 - rozpoznanie technologi jak najszybciej
 - CI dopiero po napisaniu jakiegoś kodu
