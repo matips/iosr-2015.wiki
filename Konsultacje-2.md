@@ -1,8 +1,10 @@
+# Notakta ze spotkania numer 2: 
+
 Będziemy rozwijać integrację z jarl
 
 3 tygodnie na kolejny etap. Określimy wymagania i projekt systemu. 
 
-# Rzeczy do przygotowania na 31/03 (albo na cały etap??):
+## Rzeczy do przygotowania na 31/03:
 - Zalogoawć się na przesłane dane. 
 
 ### Mateusz:
