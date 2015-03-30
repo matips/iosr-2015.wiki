@@ -28,6 +28,9 @@ OpenShift przesyła przez EDP do Sparka zadanie do policzenia stworzone przez u�
 Należy podjąć decyzję skąd zaciągamy dane - ze Swifta czy z Data Source Sahary. Należy zadbać o integracja z kontami użytkownika. Swift? 
 Itegracja ze storeagem, API
 
+Upstream: integracja Sahara+Spark ze Swiftem:
+https://blueprints.launchpad.net/sahara/+spec/edp-spark-swift-integration
+
 ## Cardrige 
 Zawiera metadane takie jak:
 - rozmiar clastra, 
