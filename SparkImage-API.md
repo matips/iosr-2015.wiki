@@ -9,7 +9,7 @@ Skrypt _job.sh_ służy do zarządzania zadaniami. Może być wywoływany na dow
 W przypadku wysyłania Job'a, skrypt wypisuje na standardowe wyjście FRAMEWORK_ID które może być potem użyte do pobrania statusu przy pomocy `job.sh status FRAMEWORK_ID`. 
 Status jest zwracany w postaci JSON'owej listy obiektów. Każdy obiekt tej listy odpowiada jednemu "task"'owi w danym "frameworku". Dostępne pola to: "id" oraz "state". Przykładowe użycie `job.sh status FRAMEWORK_ID`:
 
-  root@ubuntu:~# job.sh status 20150504-120428-251789322-5050-1672-0020
+    root@ubuntu:~# job.sh status 20150504-120428-251789322-5050-1672-0020
 [{"state": "TASK_STAGING", "id": "1"}, {"state": "TASK_RUNNING", "id": "0"}]
 
     node-admin.sh start|stop master|slave [MASTER_HOSTNAME]
