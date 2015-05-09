@@ -10,7 +10,7 @@ W przypadku wysyłania Job'a, skrypt wypisuje na standardowe wyjście FRAMEWORK_
 Status jest zwracany w postaci JSON'owej listy obiektów. Każdy obiekt tej listy odpowiada jednemu "task"'owi w danym "frameworku". Dostępne pola to: "id" oraz "state". Przykładowe użycie `job.sh status FRAMEWORK_ID`:
 
     root@ubuntu:~# job.sh status 20150504-120428-251789322-5050-1672-0020
-[{"state": "TASK_STAGING", "id": "1"}, {"state": "TASK_RUNNING", "id": "0"}]
+    [{"state": "TASK_STAGING", "id": "1"}, {"state": "TASK_RUNNING", "id": "0"}]
 
     node-admin.sh start|stop master|slave [MASTER_HOSTNAME]
     job.sh (submit CLASS JAR_PATH)|(status FRAMEWORK_ID)
