@@ -3,6 +3,7 @@ OpenShift
 1. Na razie zadania niewymagające zapisywania danych. 
 2. Uruchamianie zadań
 3. Usuwanie clustra
+4. Definiowanie klucza. 
 
 Na razie możemy działać na swoich wersjach standalone. 
 9.6.2015 kolejne spotkanie
@@ -11,6 +12,7 @@ Na razie możemy działać na swoich wersjach standalone.
 
 Testowanie:
 dodanie aplikacji
+poszczególne etapy openshifta
 zrobienie pusha
 czy cluster się utworzył
 czy job się wykonał
